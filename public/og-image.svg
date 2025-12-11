@@ -1,0 +1,25 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0A0A0A" offset="0%" />
+      <stop stop-color="#111111" offset="100%" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#6A4FFF" offset="0%" />
+      <stop stop-color="#8B7BFF" offset="100%" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="260" cy="180" r="180" fill="#6A4FFF" opacity="0.14"/>
+  <circle cx="980" cy="140" r="160" fill="#FFFFFF" opacity="0.08"/>
+  <circle cx="900" cy="480" r="200" fill="#6A4FFF" opacity="0.12"/>
+  <rect x="120" y="160" width="960" height="310" rx="28" fill="#0F0F0F" stroke="#1F1F1F" stroke-width="2"/>
+  <text x="180" y="280" fill="#B3B3B3" font-family="Inter, 'Segoe UI', sans-serif" font-size="26" letter-spacing="6">AI/ML ENGINEER & BACKEND DEVELOPER</text>
+  <text x="180" y="350" fill="#FFFFFF" font-family="Inter, 'Segoe UI', sans-serif" font-size="64" font-weight="700">FAHAT BAR KHAN</text>
+  <text x="180" y="410" fill="#B3B3B3" font-family="Inter, 'Segoe UI', sans-serif" font-size="22">
+    I build scalable APIs, intelligent systems, and automation for modern businesses.
+  </text>
+  <rect x="180" y="445" width="280" height="54" rx="14" fill="url(#accent)"/>
+  <text x="205" y="480" fill="#FFFFFF" font-family="Inter, 'Segoe UI', sans-serif" font-size="20" font-weight="600">Explore the portfolio</text>
+</svg>
+
